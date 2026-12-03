@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T18:57:28.851961Z",
+  "updated": "2026-12-03T22:39:39.705531Z",
   "source": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
   "weekly_source": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for",
   "note": "ONI (3-month running mean) is the stress index input. latest_weekly shows current-week Nino3.4 for dashboard context \u2014 it typically reads 1-2C higher than ONI during rapid El Nino onset.",
   "latest": {
-    "date": "2026-09-01",
-    "season": "ASO",
+    "date": "2026-10-01",
+    "season": "SON",
     "year": 2026,
-    "month": 9,
-    "anomaly": 2.51,
+    "month": 10,
+    "anomaly": 2.73,
     "el_nino": true,
     "la_nina": false,
     "label": "Strong El Ni\u00f1o"
@@ -8307,6 +8307,15 @@
       "year": 2026,
       "month": 9,
       "anomaly": 2.51,
+      "el_nino": true,
+      "la_nina": false
+    },
+    {
+      "date": "2026-10-01",
+      "season": "SON",
+      "year": 2026,
+      "month": 10,
+      "anomaly": 2.73,
       "el_nino": true,
       "la_nina": false
     }
