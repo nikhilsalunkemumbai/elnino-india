@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:48:36.726906Z",
+  "updated": "2026-12-13T10:38:24.686222Z",
   "source": "https://www.jamstec.go.jp/aplinfo/sintexf/DATA/dmi.monthly.txt",
   "note": "Primary: JAMSTEC HadISST monthly DMI. Supplement: JAMSTEC OISST weekly DMI for recent months. Fallback: NOAA PSL (stale after Jan 2025).",
   "latest": {
